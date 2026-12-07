@@ -124,720 +124,6 @@ footer{text-align:center;padding:16px;font-size:.7rem;color:var(--muted);border-
 <script>
 // ========== 1. 資料（多日排名，由 gen_rank_data.py 產出） ==========
 const RANK_DATA = {
- "2026/11/30": [
-  {
-   "group": "長照高齡",
-   "score": 2.05,
-   "today": 10,
-   "last3": 24,
-   "growth": 84,
-   "baseline": 5.43,
-   "pv": true,
-   "sample": "[討論] 不只深藍老人會死，深綠老人也會死",
-   "sources": {
-    "ptt": 10,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[討論] 不只深藍老人會死，深綠老人也會死",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796008249.A.8F5.html"
-    },
-    {
-     "title": "[討論] 等老人死光綠就能贏 怎麼沈伯洋沒贏",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796006707.A.F97.html"
-    },
-    {
-     "title": "Re: [討論] 台北鐵藍老人部隊還要多久會死光？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795971665.A.738.html"
-    },
-    {
-     "title": "Re: [討論] 台北鐵藍老人部隊還要多久會死光？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795969342.A.575.html"
-    },
-    {
-     "title": "Re: [討論] 台北鐵藍老人部隊還要多久會死光？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795969542.A.E86.html"
-    },
-    {
-     "title": "Re: [討論] 台北鐵藍老人部隊還要多久會死光？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795969828.A.E29.html"
-    },
-    {
-     "title": "[問卦] 到底為什麼這麼恨老人？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796049744.A.1A5.html"
-    },
-    {
-     "title": "[問卦] 有沒有家裡或認識的照護移工被騙感情",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796021979.A.F9C.html"
-    },
-    {
-     "title": "[問卦]銀髮寶爸會是甲甲獵豔群組想掰彎的對象嗎",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796015839.A.8FE.html"
-    },
-    {
-     "title": "[討論] 可以別在藍都是老人支持那套嗎",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796029628.A.784.html"
-    }
-   ],
-   "trend": [
-    2,
-    5,
-    8,
-    3,
-    6,
-    11,
-    3,
-    10
-   ],
-   "lead": 1
-  },
-  {
-   "group": "電價能源",
-   "score": 0.29,
-   "today": 19,
-   "last3": 67,
-   "growth": 6,
-   "baseline": 18,
-   "pv": true,
-   "sample": "[問卦] 烏山頭水庫 剛好可以確認光電水安全",
-   "sources": {
-    "ptt": 19,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[問卦] 烏山頭水庫 剛好可以確認光電水安全",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796008046.A.BD3.html"
-    },
-    {
-     "title": "[問卦] 南部水庫可以蓋光電板，北部不可?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795970519.A.425.html"
-    },
-    {
-     "title": "Re: [問卦] 南部水庫可以蓋光電板，北部不可?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795971808.A.8E9.html"
-    },
-    {
-     "title": "Re: [黑特] 台南人喝到烏山頭水庫的光電水會很幹嗎?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796009793.A.B2D.html"
-    },
-    {
-     "title": "[討論] 謝龍介一選完就跑去善化喝光電水牛肉湯",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796004994.A.C2F.html"
-    },
-    {
-     "title": "[討論] 核電跟空汙以後就是假議題了",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795999341.A.A91.html"
-    },
-    {
-     "title": "[討論] 北部人喝核廢水，南部喝光電水",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795998651.A.5CA.html"
-    },
-    {
-     "title": "[討論] 脆一堆崩潰說核電廠核廢料要放雙北XD",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795997590.A.60D.html"
-    },
-    {
-     "title": "[討論] 脆熱議  台中人很怕要喝光電水了",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795993479.A.9F4.html"
-    },
-    {
-     "title": "[新聞]電價貴美國兩倍，德國總理承認「廢核是重大戰略失敗」！《讀4",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796017136.A.479.html"
-    },
-    {
-     "title": "[問卦] 台中哪裡適合裝光電板",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796016515.A.82F.html"
-    },
-    {
-     "title": "[討論] 松機遷移後 蓋核電廠 可不可行",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796053316.A.C4F.html"
-    },
-    {
-     "title": "[討論] 全台縣市核電公投都通過 也在戰南北",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796044340.A.E14.html"
-    },
-    {
-     "title": "Re: [討論] 呂捷:你能接受核廢料不能接受光電水?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796042950.A.B45.html"
-    },
-    {
-     "title": "Re: [討論] 呂捷:你能接受核廢料不能接受光電水?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796043000.A.244.html"
-    },
-    {
-     "title": "Re: [討論] 呂捷:你能接受核廢料不能接受光電水?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796043165.A.0EA.html"
-    },
-    {
-     "title": "Re: [討論] 呂捷:你能接受核廢料不能接受光電水?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796043410.A.924.html"
-    },
-    {
-     "title": "[討論] 呂捷:你能接受核廢料不能接受光電水?",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796041822.A.E9D.html"
-    },
-    {
-     "title": "[黑特] 蔣萬安能選上，就是因為反光電！",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796037801.A.2FB.html"
-    }
-   ],
-   "trend": [
-    17,
-    15,
-    13,
-    10,
-    23,
-    28,
-    20,
-    19
-   ],
-   "lead": 0
-  },
-  {
-   "group": "教育",
-   "score": 0.21,
-   "today": 6,
-   "last3": 12,
-   "growth": 8,
-   "baseline": 5.57,
-   "pv": true,
-   "sample": "[問卦] 算是教育了一個汽車駕駛嗎？",
-   "sources": {
-    "ptt": 6,
-    "yt": 1
-   },
-   "links": [
-    {
-     "title": "[問卦] 算是教育了一個汽車駕駛嗎？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796000457.A.1BB.html"
-    },
-    {
-     "title": "[問卦] 現在課綱歷史到底改的多可怕？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795999768.A.FD5.html"
-    },
-    {
-     "title": "[新聞] 營養午餐、兒虐頻傳「換掉教育局、社會局",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796039199.A.4FF.html"
-    },
-    {
-     "title": "[新聞] 網傳陽明交大學生課堂失控 校方：師生均",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796037300.A.43C.html"
-    },
-    {
-     "title": "[新聞] 花蓮市第49號投票所拾獲2張空白票 學校",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796028318.A.162.html"
-    },
-    {
-     "title": "[賣/高雄/楠梓]高雄大學閱讀天悅精裝兩房",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796026782.A.350.html"
-    }
-   ],
-   "trend": [
-    3,
-    9,
-    6,
-    9,
-    6,
-    3,
-    3,
-    6
-   ],
-   "lead": 0
-  },
-  {
-   "group": "AI 科技",
-   "score": 0.0,
-   "today": 28,
-   "last3": 66,
-   "growth": -25,
-   "baseline": 37.14,
-   "pv": false,
-   "sample": "[問卦] 美國人超過半數反對AI ?",
-   "sources": {
-    "ptt": 28,
-    "yt": 8
-   },
-   "links": [
-    {
-     "title": "[問卦] 美國人超過半數反對AI ?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796008888.A.3DF.html"
-    },
-    {
-     "title": "Re: [問卦] 有沒有對岸完全跑通國產晶片訓練AI的瓜",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796004572.A.DDC.html"
-    },
-    {
-     "title": "[問卦] ai讓資安風險升高何解？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795999594.A.92C.html"
-    },
-    {
-     "title": "[問卦] 有沒有靠AI輕鬆月入十萬的八卦？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795981436.A.596.html"
-    },
-    {
-     "title": "[問卦] AI劇那麼紅，為什麼好劇情那麼少？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1795972903.A.05D.html"
-    },
-    {
-     "title": "[黑特] 蔣不聽政見盤點 Day1 AI很急松機快拆",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795998519.A.FBE.html"
-    },
-    {
-     "title": "[討論] 何欣純的普發現金要如何從AI紅利下手？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795971853.A.B37.html"
-    },
-    {
-     "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html"
-    },
-    {
-     "title": "[請益] 不忙著後空翻，日本機器人股價卻先飛了？",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1796003671.A.34A.html"
-    },
-    {
-     "title": "Re: [新聞] AI或已在密碼學取得重大突破！專家示警銀",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795992694.A.37A.html"
-    },
-    {
-     "title": "[新聞] 機器人也列出口管制！陸納管足式、輪足機",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796052682.A.FA9.html"
-    },
-    {
-     "title": "[問卦] AI的遊戲知識怎那麼強??〓〓",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796053080.A.4B7.html"
-    },
-    {
-     "title": "Re: [問卦] AI如果破解比特幣會怎樣？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796041902.A.6A3.html"
-    },
-    {
-     "title": "[問卦] 太空AI也需要記憶體 為啥會記憶體過剩 掛",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796034925.A.617.html"
-    },
-    {
-     "title": "[問卦] PTT是不是提前部署AI危機？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796033724.A.468.html"
-    },
-    {
-     "title": "[問卦] 今天AI也不順嗎？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796030597.A.184.html"
-    },
-    {
-     "title": "[問卦] 難過美國會怕中國AI劇才會禁N社晶片？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796030500.A.3F4.html"
-    },
-    {
-     "title": "[問卦] Claude到底有沒有故意破壞客戶使用的AI?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796025417.A.339.html"
-    },
-    {
-     "title": "[問卦] AI能取代的工作分布圖準嗎",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796025783.A.2E2.html"
-    },
-    {
-     "title": "[問卦] 為什麼 AI 要禁止色情內容",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796022287.A.9FA.html"
-    }
-   ],
-   "trend": [
-    39,
-    41,
-    44,
-    64,
-    34,
-    22,
-    16,
-    28
-   ],
-   "lead": 0
-  },
-  {
-   "group": "交通安全",
-   "score": 0.0,
-   "today": 7,
-   "last3": 28,
-   "growth": -52,
-   "baseline": 14.71,
-   "pv": true,
-   "sample": "[新聞] 高雄小港驚悚車禍！砂石車、機車碰撞　45歲騎士慘死",
-   "sources": {
-    "ptt": 7,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[新聞] 高雄小港驚悚車禍！砂石車、機車碰撞　45歲騎士慘死",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796009868.A.60A.html"
-    },
-    {
-     "title": "[問卦] 搭捷運看到綁飄帶的要讓位嗎？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796000851.A.AE6.html"
-    },
-    {
-     "title": "[討論] 選務工作都拍到違規了",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795999837.A.CEA.html"
-    },
-    {
-     "title": "[問卦] 交通0違規抽獎的八卦？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796042499.A.B9B.html"
-    },
-    {
-     "title": "[問卦] 為什麼台中捷運 每條都要扭來扭去的",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796020669.A.359.html"
-    },
-    {
-     "title": "[問卦] 捷運洗澡這種想法 GAY會比較容易想到?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796018536.A.DAF.html"
-    },
-    {
-     "title": "[買//] 捷運三重站三房案件",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796039792.A.47F.html"
-    }
-   ],
-   "trend": [
-    18,
-    12,
-    19,
-    13,
-    20,
-    12,
-    9,
-    7
-   ],
-   "lead": 0
-  },
-  {
-   "group": "兒少家庭",
-   "score": 0.0,
-   "today": 7,
-   "last3": 31,
-   "growth": -42,
-   "baseline": 12.14,
-   "pv": true,
-   "sample": "[問卦] 不願意生小孩還敢說愛台灣？",
-   "sources": {
-    "ptt": 7,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[問卦] 不願意生小孩還敢說愛台灣？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796010936.A.785.html"
-    },
-    {
-     "title": "[問卦] 為啥台灣對霸凌者可以輕易放過？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796009512.A.3C8.html"
-    },
-    {
-     "title": "[問卦] 霸凌是看誰的背景硬嗎？？？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796048116.A.A73.html"
-    },
-    {
-     "title": "[新聞] 營養午餐、兒虐頻傳「換掉教育局、社會局",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796039199.A.4FF.html"
-    },
-    {
-     "title": "[問卦] 如果現在生小孩  是進場撿鑽石嗎？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796018191.A.6BD.html"
-    },
-    {
-     "title": "[問卦] 職場霸凌有多少被爆出？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796019075.A.962.html"
-    },
-    {
-     "title": "[問卦] 同樣是霸凌仔為啥南北待遇差這麼多？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796016130.A.24C.html"
-    }
-   ],
-   "trend": [
-    3,
-    20,
-    12,
-    13,
-    13,
-    19,
-    5,
-    7
-   ],
-   "lead": 0
-  },
-  {
-   "group": "公共運輸",
-   "score": 0.0,
-   "today": 7,
-   "last3": 19,
-   "growth": -27,
-   "baseline": 9.57,
-   "pv": true,
-   "sample": "[新聞] 劉亦菲隨拍乘高鐵照 手機從華為換成蘋果",
-   "sources": {
-    "ptt": 7,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[新聞] 劉亦菲隨拍乘高鐵照 手機從華為換成蘋果",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796009138.A.77C.html"
-    },
-    {
-     "title": "[問卦] 搭捷運看到綁飄帶的要讓位嗎？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796000851.A.AE6.html"
-    },
-    {
-     "title": "[討論] 北漂仔上高鐵那一刻在想什麼？",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796009882.A.9DD.html"
-    },
-    {
-     "title": "[賣/新竹/竹北]高鐵/椰林大於全新三房/中央公園",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796003105.A.263.html"
-    },
-    {
-     "title": "[問卦] 為什麼台中捷運 每條都要扭來扭去的",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796020669.A.359.html"
-    },
-    {
-     "title": "[問卦] 捷運洗澡這種想法 GAY會比較容易想到?",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796018536.A.DAF.html"
-    },
-    {
-     "title": "[買//] 捷運三重站三房案件",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796039792.A.47F.html"
-    }
-   ],
-   "trend": [
-    2,
-    11,
-    10,
-    13,
-    19,
-    7,
-    5,
-    7
-   ],
-   "lead": 0
-  },
-  {
-   "group": "都更危老",
-   "score": 0.0,
-   "today": 2,
-   "last3": 10,
-   "growth": -26,
-   "baseline": 2.71,
-   "pv": true,
-   "sample": "[討論] 脆眾:沈伯洋的都更政策不切實際",
-   "sources": {
-    "ptt": 2,
-    "yt": 8
-   },
-   "links": [
-    {
-     "title": "[討論] 脆眾:沈伯洋的都更政策不切實際",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795990137.A.01C.html"
-    },
-    {
-     "title": "[閒聊] 51%多數都更，一百年都更的完嗎",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796000723.A.55B.html"
-    }
-   ],
-   "trend": [
-    5,
-    0,
-    2,
-    2,
-    2,
-    4,
-    4,
-    2
-   ],
-   "lead": 0
-  },
-  {
-   "group": "房市政策",
-   "score": 0.0,
-   "today": 2,
-   "last3": 6,
-   "growth": -64,
-   "baseline": 5.57,
-   "pv": false,
-   "sample": "[討論] 北市房價要跌了吧",
-   "sources": {
-    "ptt": 2,
-    "yt": 8
-   },
-   "links": [
-    {
-     "title": "[討論] 北市房價要跌了吧",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796051609.A.029.html"
-    },
-    {
-     "title": "[新聞] 否認33元是楊金龍防線？央行：無特定防守",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1796041472.A.650.html"
-    }
-   ],
-   "trend": [
-    4,
-    1,
-    15,
-    11,
-    4,
-    1,
-    3,
-    2
-   ],
-   "lead": 0
-  },
-  {
-   "group": "醫療健保",
-   "score": 0.0,
-   "today": 2,
-   "last3": 4,
-   "growth": -64,
-   "baseline": 5.57,
-   "pv": true,
-   "sample": "[新聞] 永和豪宅牙醫院長墜樓內幕！家屬控遭掏空",
-   "sources": {
-    "ptt": 2,
-    "yt": 3
-   },
-   "links": [
-    {
-     "title": "[新聞] 永和豪宅牙醫院長墜樓內幕！家屬控遭掏空",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796032074.A.100.html"
-    },
-    {
-     "title": "[協尋] 誠徵在中興醫院就醫過的民眾幫忙填問卷",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796020585.A.B86.html"
-    }
-   ],
-   "trend": [
-    3,
-    1,
-    3,
-    13,
-    17,
-    2,
-    0,
-    2
-   ],
-   "lead": 0
-  },
-  {
-   "group": "租屋居住",
-   "score": 0.0,
-   "today": 1,
-   "last3": 3,
-   "growth": -30,
-   "baseline": 1.43,
-   "pv": true,
-   "sample": "[請益] 租約與實際情況不符有什麼風險？",
-   "sources": {
-    "ptt": 1,
-    "yt": 6
-   },
-   "links": [
-    {
-     "title": "[請益] 租約與實際情況不符有什麼風險？",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796016767.A.F06.html"
-    }
-   ],
-   "trend": [
-    1,
-    3,
-    2,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   "lead": 0
-  },
-  {
-   "group": "勞工權益",
-   "score": 0.0,
-   "today": 1,
-   "last3": 2,
-   "growth": -68,
-   "baseline": 3.14,
-   "pv": true,
-   "sample": "[討論] 翁曉玲選後發聲：卓榮泰別想解凍薪資！",
-   "sources": {
-    "ptt": 1,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[討論] 翁曉玲選後發聲：卓榮泰別想解凍薪資！",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1795973091.A.2F7.html"
-    }
-   ],
-   "trend": [
-    1,
-    4,
-    5,
-    8,
-    3,
-    1,
-    0,
-    1
-   ],
-   "lead": 0
-  },
-  {
-   "group": "環境氣候",
-   "score": 0.0,
-   "today": 0,
-   "last3": 6,
-   "growth": -100,
-   "baseline": 1.86,
-   "pv": true,
-   "sample": "",
-   "sources": {
-    "ptt": 0,
-    "yt": 0
-   },
-   "links": [],
-   "trend": [
-    4,
-    1,
-    1,
-    0,
-    1,
-    2,
-    4,
-    0
-   ],
-   "lead": 0
-  },
-  {
-   "group": "食安",
-   "score": 0.0,
-   "today": 0,
-   "last3": 0,
-   "growth": -100,
-   "baseline": 0.14,
-   "pv": true,
-   "sample": "",
-   "sources": {
-    "ptt": 0,
-    "yt": 0
-   },
-   "links": [],
-   "trend": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "lead": 0
-  }
- ],
  "2026/12/01": [
   {
    "group": "勞工權益",
@@ -879,7 +165,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     4,
     5,
     8,
@@ -935,7 +220,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     15,
     11,
@@ -1019,7 +303,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    18,
     12,
     19,
     13,
@@ -1115,7 +398,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -1203,7 +485,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -1279,7 +560,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -1331,7 +611,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     9,
     6,
     9,
@@ -1375,7 +654,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -1419,7 +697,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     11,
     10,
     13,
@@ -1455,7 +732,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    5,
     0,
     2,
     2,
@@ -1491,7 +767,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -1523,7 +798,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     1,
     3,
     13,
@@ -1550,7 +824,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    4,
     1,
     1,
     0,
@@ -1577,7 +850,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    0,
     0,
     1,
     0,
@@ -1659,7 +931,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -1712,7 +983,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     4,
     5,
     8,
@@ -1821,7 +1091,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -1922,7 +1191,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -1987,7 +1255,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -2048,7 +1315,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    18,
     12,
     19,
     13,
@@ -2101,7 +1367,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     11,
     10,
     13,
@@ -2146,7 +1411,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     15,
     11,
@@ -2191,7 +1455,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     1,
     3,
     13,
@@ -2236,7 +1499,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     9,
     6,
     9,
@@ -2269,7 +1531,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -2302,7 +1563,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     1,
     0,
@@ -2330,7 +1590,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    5,
     0,
     2,
     2,
@@ -2358,7 +1617,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    0,
     0,
     1,
     0,
@@ -2405,7 +1663,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -2515,7 +1772,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -2589,7 +1845,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -2663,7 +1918,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     11,
     10,
     13,
@@ -2725,7 +1979,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    18,
     12,
     19,
     13,
@@ -2787,7 +2040,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -2845,7 +2097,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -2895,7 +2146,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     9,
     6,
     9,
@@ -2937,7 +2187,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     15,
     11,
@@ -2975,7 +2224,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    5,
     0,
     2,
     2,
@@ -3013,7 +2261,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     4,
     5,
     8,
@@ -3051,7 +2298,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     1,
     3,
     13,
@@ -3089,7 +2335,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     1,
     0,
@@ -3118,7 +2363,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    0,
     0,
     1,
     0,
@@ -3230,7 +2474,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -3321,7 +2564,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -3380,7 +2622,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     15,
     11,
@@ -3427,7 +2668,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     1,
     0,
@@ -3453,7 +2693,7 @@ const RANK_DATA = {
    "sample": "[問卦] 部立醫院裡面的醫生到底靠不靠譜？",
    "sources": {
     "ptt": 9,
-    "yt": 2
+    "yt": 17
    },
    "links": [
     {
@@ -3494,7 +2734,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     1,
     3,
     13,
@@ -3565,7 +2804,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -3624,7 +2862,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    18,
     12,
     19,
     13,
@@ -3683,7 +2920,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     11,
     10,
     13,
@@ -3726,7 +2962,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     9,
     6,
     9,
@@ -3765,7 +3000,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    5,
     0,
     2,
     2,
@@ -3804,7 +3038,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -3843,7 +3076,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     4,
     5,
     8,
@@ -3879,7 +3111,6 @@ const RANK_DATA = {
    ],
    "trend": [
     0,
-    0,
     1,
     0,
     0,
@@ -3908,7 +3139,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -4021,7 +3251,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -4039,15 +3268,15 @@ const RANK_DATA = {
   },
   {
    "group": "AI 科技",
-   "score": 5.14,
-   "today": 57,
-   "last3": 146,
-   "growth": 108,
+   "score": 6.53,
+   "today": 65,
+   "last3": 154,
+   "growth": 137,
    "baseline": 27.43,
    "pv": false,
    "sample": "[問卦] 有結合 DEI 的 AI 影片嗎？",
    "sources": {
-    "ptt": 57,
+    "ptt": 65,
     "yt": 36
    },
    "links": [
@@ -4133,7 +3362,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -4145,7 +3373,7 @@ const RANK_DATA = {
     22,
     44,
     45,
-    57
+    65
    ],
    "lead": 0
   },
@@ -4201,7 +3429,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     9,
     6,
     9,
@@ -4253,7 +3480,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    5,
     0,
     2,
     2,
@@ -4313,7 +3539,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     15,
     11,
@@ -4389,7 +3614,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    18,
     12,
     19,
     13,
@@ -4433,7 +3657,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    4,
     1,
     1,
     0,
@@ -4509,7 +3732,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -4573,7 +3795,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -4617,7 +3838,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    2,
     11,
     10,
     13,
@@ -4644,7 +3864,7 @@ const RANK_DATA = {
    "sample": "Re: [問卦] 抽血手頂到護理師胸部要道歉嗎qq?",
    "sources": {
     "ptt": 2,
-    "yt": 0
+    "yt": 5
    },
    "links": [
     {
@@ -4657,7 +3877,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    3,
     1,
     3,
     13,
@@ -4693,7 +3912,6 @@ const RANK_DATA = {
     }
    ],
    "trend": [
-    1,
     4,
     5,
     8,
@@ -4730,7 +3948,6 @@ const RANK_DATA = {
    ],
    "trend": [
     0,
-    0,
     1,
     0,
     0,
@@ -4760,7 +3977,6 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -4779,74 +3995,129 @@ const RANK_DATA = {
  ],
  "2026/12/06": [
   {
-   "group": "勞工權益",
-   "score": 1.82,
-   "today": 6,
-   "last3": 9,
-   "growth": 133,
-   "baseline": 2.57,
+   "group": "教育",
+   "score": 13.76,
+   "today": 21,
+   "last3": 33,
+   "growth": 308,
+   "baseline": 5.14,
    "pv": true,
-   "sample": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+   "sample": "[討論] 淺談民進黨執政下教育現場",
    "sources": {
-    "ptt": 6,
-    "yt": 0
+    "ptt": 21,
+    "yt": 2
    },
    "links": [
     {
-     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796526762.A.155.html"
+     "title": "[討論] 淺談民進黨執政下教育現場",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796524784.A.B4F.html"
     },
     {
-     "title": "[新聞] 高雄受僱員工平均總薪資輸給台南 關鍵在",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796521811.A.A7D.html"
+     "title": "[討論] 教育現場怎麼了",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796519998.A.995.html"
     },
     {
-     "title": "[問卦] 中國產能過剩 高雄員工控訴遭惡意資遣",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796522950.A.4C1.html"
+     "title": "Re: [新聞] 高雄某國中生墜樓不治 教育局：有健康因",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796523481.A.611.html"
     },
     {
-     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796518679.A.9A8.html"
+     "title": "[問卦] 高中升學選考日文可能嗎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796569168.A.828.html"
     },
     {
-     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796510024.A.16E.html"
+     "title": "Re: [問卦] 高中升學選考日文可能嗎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796570586.A.4B5.html"
     },
     {
-     "title": "[爆卦] 2025 各縣市薪資中位數排名",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796492610.A.988.html"
+     "title": "[問卦] 台科大學士逕讀台大博士是不是超屌？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796565035.A.C61.html"
+    },
+    {
+     "title": "[問卦] 蒐集台大學號 B+F 開頭是不是超屌？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796552538.A.AB8.html"
+    },
+    {
+     "title": "[問卦] 你大學畢業第一份薪水多少？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796543498.A.F13.html"
+    },
+    {
+     "title": "[新聞] 教育部台語動畫網上架MyGO　官網被擠爆承",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796537186.A.798.html"
+    },
+    {
+     "title": "[新聞] 台中女教師校慶日墜樓身亡 校方回應了",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796535436.A.27D.html"
+    },
+    {
+     "title": "Re: [問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796535860.A.4D2.html"
+    },
+    {
+     "title": "Re: [問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796532824.A.4D0.html"
+    },
+    {
+     "title": "Re: [問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796533452.A.4D3.html"
+    },
+    {
+     "title": "Re: [問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796530720.A.039.html"
+    },
+    {
+     "title": "[問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796529027.A.996.html"
+    },
+    {
+     "title": "Re: [問卦] 為什麼AI的發展跟學校老師說得不一樣？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796529224.A.D37.html"
+    },
+    {
+     "title": "Re: [討論] 淺談民進黨執政下教育現場",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796539487.A.F1D.html"
+    },
+    {
+     "title": "Re: [討論] 淺談民進黨執政下教育現場",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796532020.A.335.html"
+    },
+    {
+     "title": "Re: [新聞] 高雄某國中生墜樓不治 教育局：有健康因",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796540983.A.EAA.html"
+    },
+    {
+     "title": "Re: [新聞] 高雄某國中生墜樓不治 教育局：有健康因",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796545370.A.075.html"
     }
    ],
    "trend": [
-    1,
+    9,
+    6,
+    9,
+    6,
+    3,
+    3,
+    6,
+    6,
     4,
     5,
-    8,
     3,
-    1,
-    0,
-    1,
-    6,
-    6,
-    2,
-    2,
-    1,
-    6
+    9,
+    21
    ],
    "lead": 1
   },
   {
    "group": "AI 科技",
-   "score": 0.0,
-   "today": 11,
-   "last3": 113,
-   "growth": -66,
-   "baseline": 32.43,
+   "score": 5.2,
+   "today": 78,
+   "last3": 188,
+   "growth": 132,
+   "baseline": 33.57,
    "pv": false,
    "sample": "[問卦]台積電為什麼不學老黃，硬起來賣中國？",
    "sources": {
-    "ptt": 11,
-    "yt": 6
+    "ptt": 78,
+    "yt": 37
    },
    "links": [
     {
@@ -4892,10 +4163,45 @@ const RANK_DATA = {
     {
      "title": "Re: [問卦] 認真問 AI其實算是一種外星人吧？",
      "url": "https://www.ptt.cc/bbs/Gossiping/M.1796487744.A.1E7.html"
+    },
+    {
+     "title": "[問卦] 名醫：蠢蛋才信台積電去美是掏空",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796570797.A.5B5.html"
+    },
+    {
+     "title": "[問卦] AI時代爆走兄弟軌道車可聲控了嗎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796570909.A.54D.html"
+    },
+    {
+     "title": "[問卦] 現在還能分出真人劇或純AI劇嗎??",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796567352.A.646.html"
+    },
+    {
+     "title": "[新聞] 台積電請求跟進！鼎泰豐插旗亞利桑那人氣",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796567903.A.DE4.html"
+    },
+    {
+     "title": "[問卦] 昭和渣男之歌(AI)  完成度太高了吧?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796562646.A.3B4.html"
+    },
+    {
+     "title": "[問卦] 為啥民主黨這麼想要ai放緩？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796563949.A.EFA.html"
+    },
+    {
+     "title": "[新聞] 影音／好敢要！H200晶片銷中「川普要抽50",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796560865.A.A7E.html"
+    },
+    {
+     "title": "[問卦] 怎沒人用AI做出超恐怖恐懼的圖影文",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796560951.A.DFB.html"
+    },
+    {
+     "title": "Re: [問卦] 你會希望AI破解什麼未解之謎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796559358.A.760.html"
     }
    ],
    "trend": [
-    39,
     41,
     44,
     64,
@@ -4907,22 +4213,154 @@ const RANK_DATA = {
     22,
     44,
     45,
-    57,
-    11
+    65,
+    78
+   ],
+   "lead": 0
+  },
+  {
+   "group": "勞工權益",
+   "score": 3.7,
+   "today": 9,
+   "last3": 12,
+   "growth": 250,
+   "baseline": 2.57,
+   "pv": true,
+   "sample": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+   "sources": {
+    "ptt": 9,
+    "yt": 79
+   },
+   "links": [
+    {
+     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796526762.A.155.html"
+    },
+    {
+     "title": "[新聞] 高雄受僱員工平均總薪資輸給台南 關鍵在",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796521811.A.A7D.html"
+    },
+    {
+     "title": "[問卦] 中國產能過剩 高雄員工控訴遭惡意資遣",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796522950.A.4C1.html"
+    },
+    {
+     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796518679.A.9A8.html"
+    },
+    {
+     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796510024.A.16E.html"
+    },
+    {
+     "title": "[爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796492610.A.988.html"
+    },
+    {
+     "title": "[問卦] 台北薪資被新竹屌打？不找台積電進駐？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796532880.A.59D.html"
+    },
+    {
+     "title": "[討論] 高中外勞動部長, 有比較好嗎?",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796564442.A.CD4.html"
+    },
+    {
+     "title": "[新聞] Mercedes-Benz與工會達成協議！員工每周",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796551725.A.905.html"
+    }
+   ],
+   "trend": [
+    4,
+    5,
+    8,
+    3,
+    1,
+    0,
+    1,
+    6,
+    6,
+    2,
+    2,
+    1,
+    9
+   ],
+   "lead": 0
+  },
+  {
+   "group": "房市政策",
+   "score": 2.03,
+   "today": 8,
+   "last3": 22,
+   "growth": 70,
+   "baseline": 4.71,
+   "pv": false,
+   "sample": "[問卦] AI取代白領，會影響台北房價？",
+   "sources": {
+    "ptt": 8,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[問卦] AI取代白領，會影響台北房價？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796524600.A.996.html"
+    },
+    {
+     "title": "[新聞] 別只算房價漲多少！「股神」巴菲特為何說",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1796518875.A.4AD.html"
+    },
+    {
+     "title": "[請益] 二房預售格局請益",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1796526369.A.B06.html"
+    },
+    {
+     "title": "[問卦] 12月不升息，就能拿台幣來做套利交易了?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796561690.A.524.html"
+    },
+    {
+     "title": "[討論] 日本央行告知政府 下週將升息至1.5%",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796557349.A.A3C.html"
+    },
+    {
+     "title": "[新聞] 房市面臨升息壓力 房仲:升半碼「市場頂",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1796554482.A.B5F.html"
+    },
+    {
+     "title": "[新聞] 共同社:日本央行告知政府 下週將升息至1.5%",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796556327.A.C60.html"
+    },
+    {
+     "title": "[新聞] 央行12/17恐吹升息風！專家估連升2至3次",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796567435.A.D66.html"
+    }
+   ],
+   "trend": [
+    1,
+    15,
+    11,
+    4,
+    1,
+    3,
+    2,
+    7,
+    4,
+    3,
+    7,
+    7,
+    8
    ],
    "lead": 0
   },
   {
    "group": "兒少家庭",
-   "score": 0.0,
-   "today": 10,
-   "last3": 56,
-   "growth": -20,
+   "score": 1.28,
+   "today": 20,
+   "last3": 66,
+   "growth": 61,
    "baseline": 12.43,
    "pv": true,
    "sample": "Re: [新聞] 快訊／林廷翰婉拒接基隆兒少處長　黃國昌",
    "sources": {
-    "ptt": 10,
+    "ptt": 20,
     "yt": 0
    },
    "links": [
@@ -4965,10 +4403,49 @@ const RANK_DATA = {
     {
      "title": "[交換] 兒童桌遊交換飲料",
      "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796489632.A.7B1.html"
+    },
+    {
+     "title": "[問卦] 把Ptt關了解決少子化如何",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796545652.A.88F.html"
+    },
+    {
+     "title": "Re: [新聞] 婉拒接基隆兒少處長　林廷翰：為基隆",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796536786.A.671.html"
+    },
+    {
+     "title": "Re: [新聞] 快訊／林廷翰婉拒接基隆兒少處長　黃國昌",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796535218.A.CFC.html"
+    },
+    {
+     "title": "Re: [新聞] 婉拒接基隆兒少處長　林廷翰：為基隆",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796532109.A.5D9.html"
+    },
+    {
+     "title": "Re: [新聞] 快訊／林廷翰婉拒接基隆兒少處長　黃國昌",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796531459.A.2E6.html"
+    },
+    {
+     "title": "[新聞] 婉拒接基隆兒少處長　林廷翰：為基隆付出",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796530130.A.FA0.html"
+    },
+    {
+     "title": "[討論] 竹北 白霸凌藍  新竹縣錯不在鄭麗文",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796537977.A.FDD.html"
+    },
+    {
+     "title": "[討論] 政黑是不是不在意高雄疑似霸凌自殺案",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796533349.A.991.html"
+    },
+    {
+     "title": "[討論] 藍白不是支持霸凌媽媽萬美玲黨立委嗎？",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796535265.A.DFB.html"
+    },
+    {
+     "title": "Re: [新聞]快訊／林廷翰婉拒接基隆兒少處長　黃",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796531731.A.E2B.html"
     }
    ],
    "trend": [
-    3,
     20,
     12,
     13,
@@ -4981,21 +4458,21 @@ const RANK_DATA = {
     8,
     10,
     36,
-    10
+    20
    ],
    "lead": 0
   },
   {
    "group": "電價能源",
    "score": 0.0,
-   "today": 5,
-   "last3": 15,
-   "growth": -62,
+   "today": 12,
+   "last3": 22,
+   "growth": -8,
    "baseline": 13,
    "pv": true,
    "sample": "[新聞] 公投核二三加速重啟 全民估省1兆元電費",
    "sources": {
-    "ptt": 5,
+    "ptt": 12,
     "yt": 0
    },
    "links": [
@@ -5018,10 +4495,37 @@ const RANK_DATA = {
     {
      "title": "[閒聊] 感覺東西都漲價了",
      "url": "https://www.ptt.cc/bbs/WomenTalk/M.1796496038.A.421.html"
+    },
+    {
+     "title": "[問卦] 有沒有殼牌機油漲價超誇張的八卦？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796564680.A.0EE.html"
+    },
+    {
+     "title": "[新聞] 台中空品差…網傳中火燃煤火力全開 台電",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796540654.A.051.html"
+    },
+    {
+     "title": "[問卦] AI運作很耗電，火葬場何不火化發電？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796532037.A.878.html"
+    },
+    {
+     "title": "Re: [討論] 台灣沒那個咖稱搞光電吧！",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796572750.A.7DD.html"
+    },
+    {
+     "title": "[討論] 慟！台南七股砍了近20萬顆樹設光電板",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796569370.A.32B.html"
+    },
+    {
+     "title": "[討論] 台灣沒那個咖稱搞光電吧！",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796571966.A.C61.html"
+    },
+    {
+     "title": "[黑特] 長興淨水廠和龍山寺的太陽能板啥時拆",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796566429.A.A83.html"
     }
    ],
    "trend": [
-    17,
     15,
     13,
     10,
@@ -5034,222 +4538,54 @@ const RANK_DATA = {
     7,
     2,
     8,
-    5
-   ],
-   "lead": 0
-  },
-  {
-   "group": "房市政策",
-   "score": 0.0,
-   "today": 3,
-   "last3": 17,
-   "growth": -36,
-   "baseline": 4.71,
-   "pv": false,
-   "sample": "[問卦] AI取代白領，會影響台北房價？",
-   "sources": {
-    "ptt": 3,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[問卦] AI取代白領，會影響台北房價？",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796524600.A.996.html"
-    },
-    {
-     "title": "[新聞] 別只算房價漲多少！「股神」巴菲特為何說",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796518875.A.4AD.html"
-    },
-    {
-     "title": "[請益] 二房預售格局請益",
-     "url": "https://www.ptt.cc/bbs/home-sale/M.1796526369.A.B06.html"
-    }
-   ],
-   "trend": [
-    4,
-    1,
-    15,
-    11,
-    4,
-    1,
-    3,
-    2,
-    7,
-    4,
-    3,
-    7,
-    7,
-    3
-   ],
-   "lead": 0
-  },
-  {
-   "group": "教育",
-   "score": 0.0,
-   "today": 3,
-   "last3": 15,
-   "growth": -42,
-   "baseline": 5.14,
-   "pv": true,
-   "sample": "[討論] 淺談民進黨執政下教育現場",
-   "sources": {
-    "ptt": 3,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[討論] 淺談民進黨執政下教育現場",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796524784.A.B4F.html"
-    },
-    {
-     "title": "[討論] 教育現場怎麼了",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796519998.A.995.html"
-    },
-    {
-     "title": "Re: [新聞] 高雄某國中生墜樓不治 教育局：有健康因",
-     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796523481.A.611.html"
-    }
-   ],
-   "trend": [
-    3,
-    9,
-    6,
-    9,
-    6,
-    3,
-    3,
-    6,
-    6,
-    4,
-    5,
-    3,
-    9,
-    3
-   ],
-   "lead": 0
-  },
-  {
-   "group": "都更危老",
-   "score": 0.0,
-   "today": 1,
-   "last3": 8,
-   "growth": -59,
-   "baseline": 2.43,
-   "pv": true,
-   "sample": "[討論] 台北市的人，基本上只在乎都更而已",
-   "sources": {
-    "ptt": 1,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[討論] 台北市的人，基本上只在乎都更而已",
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796515434.A.F80.html"
-    }
-   ],
-   "trend": [
-    5,
-    0,
-    2,
-    2,
-    2,
-    4,
-    4,
-    2,
-    2,
-    0,
-    2,
-    2,
-    5,
-    1
-   ],
-   "lead": 0
-  },
-  {
-   "group": "環境氣候",
-   "score": 0.0,
-   "today": 1,
-   "last3": 8,
-   "growth": -50,
-   "baseline": 2,
-   "pv": true,
-   "sample": "[問卦] 冬天高雄空氣品質怎麼變好了？！",
-   "sources": {
-    "ptt": 1,
-    "yt": 0
-   },
-   "links": [
-    {
-     "title": "[問卦] 冬天高雄空氣品質怎麼變好了？！",
-     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796522152.A.8F3.html"
-    }
-   ],
-   "trend": [
-    4,
-    1,
-    1,
-    0,
-    1,
-    2,
-    4,
-    0,
-    0,
-    1,
-    2,
-    4,
-    3,
-    1
-   ],
-   "lead": 0
-  },
-  {
-   "group": "交通安全",
-   "score": 0.0,
-   "today": 0,
-   "last3": 18,
-   "growth": -100,
-   "baseline": 9.14,
-   "pv": true,
-   "sample": "",
-   "sources": {
-    "ptt": 0,
-    "yt": 0
-   },
-   "links": [],
-   "trend": [
-    18,
-    12,
-    19,
-    13,
-    20,
-    12,
-    9,
-    7,
-    14,
-    8,
-    8,
-    7,
-    11,
-    0
+    12
    ],
    "lead": 0
   },
   {
    "group": "長照高齡",
    "score": 0.0,
-   "today": 0,
-   "last3": 26,
-   "growth": -100,
+   "today": 7,
+   "last3": 33,
+   "growth": -27,
    "baseline": 9.57,
    "pv": true,
-   "sample": "",
+   "sample": "[問卦] 馬路三寶是指 老人+男人+什麼人？",
    "sources": {
-    "ptt": 0,
+    "ptt": 7,
     "yt": 0
    },
-   "links": [],
+   "links": [
+    {
+     "title": "[問卦] 馬路三寶是指 老人+男人+什麼人？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796547670.A.293.html"
+    },
+    {
+     "title": "[討論] 不要再罵眷村以及老人啦！他們錯在哪？",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796552198.A.444.html"
+    },
+    {
+     "title": "[討論] 民進黨支持者別再罵眷村老人了",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796553692.A.F29.html"
+    },
+    {
+     "title": "Re: [討論] 成功國宅老人就該多走樓梯",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796551403.A.4AF.html"
+    },
+    {
+     "title": "Re: [討論] 成功國宅老人就該多走樓梯",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796551742.A.72A.html"
+    },
+    {
+     "title": "Re: [討論] 成功國宅老人就該多走樓梯",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796548406.A.38C.html"
+    },
+    {
+     "title": "[討論] 成功國宅老人就該多走樓梯",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796538129.A.CD8.html"
+    }
+   ],
    "trend": [
-    2,
     5,
     8,
     3,
@@ -5262,7 +4598,231 @@ const RANK_DATA = {
     11,
     15,
     11,
-    0
+    7
+   ],
+   "lead": 0
+  },
+  {
+   "group": "交通安全",
+   "score": 0.0,
+   "today": 6,
+   "last3": 24,
+   "growth": -34,
+   "baseline": 9.14,
+   "pv": true,
+   "sample": "[新聞] 桃園休旅車左轉KO行人！女撐傘走斑馬線仍遭撞　驚悚畫面曝",
+   "sources": {
+    "ptt": 6,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[新聞] 桃園休旅車左轉KO行人！女撐傘走斑馬線仍遭撞　驚悚畫面曝",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796566512.A.DEF.html"
+    },
+    {
+     "title": "[問卦] 紐約捷運是格鬥場嗎",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796566965.A.060.html"
+    },
+    {
+     "title": "Re: [新聞] 北市大安嚴重車禍！女騎士遭輾「左腳截肢",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796548710.A.3FB.html"
+    },
+    {
+     "title": "[新聞] 北市大安嚴重車禍！女騎士遭輾「左腳截肢",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796542516.A.136.html"
+    },
+    {
+     "title": "[問卦] 捷運善導寺站這邊的星巴克好多人喔？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796541469.A.783.html"
+    },
+    {
+     "title": "[討論] 廖偉翔成功爭取捷運藍線是什麼哏？",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796565545.A.9D9.html"
+    }
+   ],
+   "trend": [
+    12,
+    19,
+    13,
+    20,
+    12,
+    9,
+    7,
+    14,
+    8,
+    8,
+    7,
+    11,
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "group": "公共運輸",
+   "score": 0.0,
+   "today": 4,
+   "last3": 14,
+   "growth": -35,
+   "baseline": 6.14,
+   "pv": true,
+   "sample": "[問卦] 紐約捷運是格鬥場嗎",
+   "sources": {
+    "ptt": 4,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[問卦] 紐約捷運是格鬥場嗎",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796566965.A.060.html"
+    },
+    {
+     "title": "[問卦] 捷運善導寺站這邊的星巴克好多人喔？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796541469.A.783.html"
+    },
+    {
+     "title": "[新聞] 騎車竟遇到野生柯文哲騎YouBike 網：這",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796530325.A.7A6.html"
+    },
+    {
+     "title": "[討論] 廖偉翔成功爭取捷運藍線是什麼哏？",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796565545.A.9D9.html"
+    }
+   ],
+   "trend": [
+    11,
+    10,
+    13,
+    19,
+    7,
+    5,
+    7,
+    4,
+    6,
+    11,
+    7,
+    3,
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "group": "都更危老",
+   "score": 0.0,
+   "today": 2,
+   "last3": 9,
+   "growth": -18,
+   "baseline": 2.43,
+   "pv": true,
+   "sample": "[討論] 台北市的人，基本上只在乎都更而已",
+   "sources": {
+    "ptt": 2,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[討論] 台北市的人，基本上只在乎都更而已",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796515434.A.F80.html"
+    },
+    {
+     "title": "[新聞] 沈伯洋選後前往花蓮關心震後重建 下一",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796538843.A.70C.html"
+    }
+   ],
+   "trend": [
+    0,
+    2,
+    2,
+    2,
+    4,
+    4,
+    2,
+    2,
+    0,
+    2,
+    2,
+    5,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "group": "醫療健保",
+   "score": 0.0,
+   "today": 2,
+   "last3": 13,
+   "growth": -30,
+   "baseline": 2.86,
+   "pv": true,
+   "sample": "Re: [新聞] 獨家｜起底恐怖護理之家　負責人子賺上億",
+   "sources": {
+    "ptt": 2,
+    "yt": 3
+   },
+   "links": [
+    {
+     "title": "Re: [新聞] 獨家｜起底恐怖護理之家　負責人子賺上億",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796552959.A.C5B.html"
+    },
+    {
+     "title": "[問卦] 如果五年後護理師一直辭職怎辦？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796550047.A.ADB.html"
+    }
+   ],
+   "trend": [
+    1,
+    3,
+    13,
+    17,
+    2,
+    0,
+    2,
+    1,
+    4,
+    2,
+    9,
+    2,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "group": "環境氣候",
+   "score": 0.0,
+   "today": 2,
+   "last3": 9,
+   "growth": 0,
+   "baseline": 2,
+   "pv": true,
+   "sample": "[問卦] 冬天高雄空氣品質怎麼變好了？！",
+   "sources": {
+    "ptt": 2,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[問卦] 冬天高雄空氣品質怎麼變好了？！",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796522152.A.8F3.html"
+    },
+    {
+     "title": "[閒聊] 今天的空氣品質真的很好",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796548059.A.5C1.html"
+    }
+   ],
+   "trend": [
+    1,
+    1,
+    0,
+    1,
+    2,
+    4,
+    0,
+    0,
+    1,
+    2,
+    4,
+    3,
+    2
    ],
    "lead": 0
   },
@@ -5277,11 +4837,10 @@ const RANK_DATA = {
    "sample": "",
    "sources": {
     "ptt": 0,
-    "yt": 0
+    "yt": 1
    },
    "links": [],
    "trend": [
-    1,
     3,
     2,
     1,
@@ -5294,38 +4853,6 @@ const RANK_DATA = {
     4,
     0,
     0,
-    0
-   ],
-   "lead": 0
-  },
-  {
-   "group": "醫療健保",
-   "score": 0.0,
-   "today": 0,
-   "last3": 11,
-   "growth": -100,
-   "baseline": 2.86,
-   "pv": true,
-   "sample": "",
-   "sources": {
-    "ptt": 0,
-    "yt": 0
-   },
-   "links": [],
-   "trend": [
-    3,
-    1,
-    3,
-    13,
-    17,
-    2,
-    0,
-    2,
-    1,
-    4,
-    2,
-    9,
-    2,
     0
    ],
    "lead": 0
@@ -5341,11 +4868,10 @@ const RANK_DATA = {
    "sample": "",
    "sources": {
     "ptt": 0,
-    "yt": 9
+    "yt": 19
    },
    "links": [],
    "trend": [
-    0,
     0,
     1,
     0,
@@ -5361,14 +4887,477 @@ const RANK_DATA = {
     0
    ],
    "lead": 0
+  }
+ ],
+ "2026/12/07": [
+  {
+   "group": "勞工權益",
+   "score": 0.46,
+   "today": 5,
+   "last3": 15,
+   "growth": 30,
+   "baseline": 3.86,
+   "pv": true,
+   "sample": "[問卦] 鬼子棒子和東南亞勞工在歐美也是黃猴子嗎",
+   "sources": {
+    "ptt": 5,
+    "yt": 6
+   },
+   "links": [
+    {
+     "title": "[問卦] 鬼子棒子和東南亞勞工在歐美也是黃猴子嗎",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796610635.A.2CC.html"
+    },
+    {
+     "title": "[問卦] 所以台灣人民拿印度勞工政策沒輒？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796602296.A.251.html"
+    },
+    {
+     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796598312.A.4F2.html"
+    },
+    {
+     "title": "Re: [爆卦] 2025 各縣市薪資中位數排名",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796579737.A.827.html"
+    },
+    {
+     "title": "[討論] 網軍薪資大約多少",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796608874.A.F82.html"
+    }
+   ],
+   "trend": [
+    4,
+    5,
+    8,
+    3,
+    1,
+    0,
+    1,
+    6,
+    6,
+    2,
+    2,
+    1,
+    9,
+    5
+   ],
+   "lead": 1
   },
   {
-   "group": "公共運輸",
+   "group": "AI 科技",
+   "score": 0.0,
+   "today": 10,
+   "last3": 153,
+   "growth": -76,
+   "baseline": 42.43,
+   "pv": false,
+   "sample": "[新聞] 台積電外移是「棄台」前奏？　日學者：川",
+   "sources": {
+    "ptt": 10,
+    "yt": 5
+   },
+   "links": [
+    {
+     "title": "[新聞] 台積電外移是「棄台」前奏？　日學者：川",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796615135.A.E0E.html"
+    },
+    {
+     "title": "[新聞] 蔣萬安銀白髮源自中國AI劇？綠黨團籲說明",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613915.A.8BC.html"
+    },
+    {
+     "title": "[新聞] 防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796605858.A.30F.html"
+    },
+    {
+     "title": "[新聞] YouTube 出手打擊 AI 音樂 全 AI 生成歌",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796606061.A.83F.html"
+    },
+    {
+     "title": "[問卦] Seedance模型還是AI影片霸主嗎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796604533.A.1F4.html"
+    },
+    {
+     "title": "[問卦] 為什麼不用ai去查畢業論文 全國都查一遍?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796582171.A.5A6.html"
+    },
+    {
+     "title": "[討論] 蔡英文是不是被台積電嗆了",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796614414.A.7E8.html"
+    },
+    {
+     "title": "Re: [轉錄] 不禮貌鄉民團用AI證實台中做票",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796601233.A.28D.html"
+    },
+    {
+     "title": "Re: [轉錄] 不禮貌鄉民團用AI證實台中做票",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796576327.A.FB8.html"
+    },
+    {
+     "title": "[新聞] 怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796615374.A.B9D.html"
+    }
+   ],
+   "trend": [
+    41,
+    44,
+    64,
+    34,
+    22,
+    16,
+    28,
+    15,
+    22,
+    44,
+    45,
+    65,
+    78,
+    10
+   ],
+   "lead": 0
+  },
+  {
+   "group": "兒少家庭",
+   "score": 0.0,
+   "today": 10,
+   "last3": 66,
+   "growth": -31,
+   "baseline": 14.57,
+   "pv": true,
+   "sample": "[問卦] 少子化就國安危機前陣子在美化什麼啦？",
+   "sources": {
+    "ptt": 10,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[問卦] 少子化就國安危機前陣子在美化什麼啦？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796615866.A.155.html"
+    },
+    {
+     "title": "[問卦] 少子化 錢給外勞賺走 你真的可以嗎？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613701.A.226.html"
+    },
+    {
+     "title": "[新聞] 美托育中心爆醜聞！女助理涉性侵5男童「7",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796608955.A.75F.html"
+    },
+    {
+     "title": "[問卦] 反制印度外勞的方法,就是生小孩?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796606314.A.C9F.html"
+    },
+    {
+     "title": "[問卦] 全世界少子化 人口輸出哪國能笑到最後",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796606620.A.A89.html"
+    },
+    {
+     "title": "[問卦] 二三十幾歲的人不生小孩 沒有社會責任感",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796605756.A.E94.html"
+    },
+    {
+     "title": "[問卦] 沒生小孩,長照以後要誰幫忙?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796603896.A.B6E.html"
+    },
+    {
+     "title": "[問卦]脆:75-85年次出生的人只顧自己爽不生小孩",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796604236.A.AF9.html"
+    },
+    {
+     "title": "[問卦] 大谷翔平在美國有沒有遇到霸凌事件？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796575226.A.113.html"
+    },
+    {
+     "title": "[交換] 兒童軌道玩具組 換罐頭",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1796608672.A.FD9.html"
+    }
+   ],
+   "trend": [
+    20,
+    12,
+    13,
+    13,
+    19,
+    5,
+    7,
+    12,
+    9,
+    8,
+    10,
+    36,
+    20,
+    10
+   ],
+   "lead": 0
+  },
+  {
+   "group": "長照高齡",
+   "score": 0.0,
+   "today": 5,
+   "last3": 23,
+   "growth": -51,
+   "baseline": 10.14,
+   "pv": true,
+   "sample": "[問卦] 桃園大溪永昌路是不是不適合老人騎",
+   "sources": {
+    "ptt": 5,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[問卦] 桃園大溪永昌路是不是不適合老人騎",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613890.A.07D.html"
+    },
+    {
+     "title": "[問卦] 外勞根本超划算吧？不用負擔教育跟養老",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613449.A.33D.html"
+    },
+    {
+     "title": "[問卦] 外勞跑去日韓 那台灣的長照誰要幹？",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796607451.A.55C.html"
+    },
+    {
+     "title": "[問卦] 沒生小孩,長照以後要誰幫忙?",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796603896.A.B6E.html"
+    },
+    {
+     "title": "[黑特] 所以沈伯洋敗選報告就是老人太多、基本盤",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796586845.A.3B3.html"
+    }
+   ],
+   "trend": [
+    5,
+    8,
+    3,
+    6,
+    11,
+    3,
+    10,
+    4,
+    13,
+    11,
+    15,
+    11,
+    7,
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "group": "教育",
+   "score": 0.0,
+   "today": 5,
+   "last3": 35,
+   "growth": -35,
+   "baseline": 7.71,
+   "pv": true,
+   "sample": "Re: [問卦] 大學時沒交女朋友的男森是不是就沒機會了",
+   "sources": {
+    "ptt": 5,
+    "yt": 2
+   },
+   "links": [
+    {
+     "title": "Re: [問卦] 大學時沒交女朋友的男森是不是就沒機會了",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796614494.A.55F.html"
+    },
+    {
+     "title": "[問卦] 外勞根本超划算吧？不用負擔教育跟養老",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613449.A.33D.html"
+    },
+    {
+     "title": "[問卦] 大學時沒交女朋友的男森是不是就沒機會了",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796613560.A.094.html"
+    },
+    {
+     "title": "[問卦] 儒家教育是不是很屌",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796579046.A.145.html"
+    },
+    {
+     "title": "[討論] 高等教育靠印度、印尼、越南老師？",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796607900.A.48A.html"
+    }
+   ],
+   "trend": [
+    9,
+    6,
+    9,
+    6,
+    3,
+    3,
+    6,
+    6,
+    4,
+    5,
+    3,
+    9,
+    21,
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "group": "電價能源",
+   "score": 0.0,
+   "today": 3,
+   "last3": 23,
+   "growth": -75,
+   "baseline": 11.86,
+   "pv": true,
+   "sample": "[新聞] 台電：再運轉…核三已審過 核二將提計畫",
+   "sources": {
+    "ptt": 3,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[新聞] 台電：再運轉…核三已審過 核二將提計畫",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796604931.A.DFA.html"
+    },
+    {
+     "title": "Re: [討論] 台灣沒那個咖稱搞光電吧！",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796578838.A.A07.html"
+    },
+    {
+     "title": "Re: [討論] 台灣沒那個咖稱搞光電吧！",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796573770.A.638.html"
+    }
+   ],
+   "trend": [
+    15,
+    13,
+    10,
+    23,
+    28,
+    20,
+    19,
+    17,
+    18,
+    7,
+    2,
+    8,
+    12,
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "group": "交通安全",
+   "score": 0.0,
+   "today": 1,
+   "last3": 18,
+   "growth": -89,
+   "baseline": 8.71,
+   "pv": true,
+   "sample": "Re: [新聞] 桃園休旅車左轉KO行人！女撐傘走斑馬線仍遭撞　驚悚畫面",
+   "sources": {
+    "ptt": 1,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "Re: [新聞] 桃園休旅車左轉KO行人！女撐傘走斑馬線仍遭撞　驚悚畫面",
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796595197.A.5BB.html"
+    }
+   ],
+   "trend": [
+    12,
+    19,
+    13,
+    20,
+    12,
+    9,
+    7,
+    14,
+    8,
+    8,
+    7,
+    11,
+    6,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "group": "房市政策",
+   "score": 0.0,
+   "today": 1,
+   "last3": 16,
+   "growth": -82,
+   "baseline": 5.43,
+   "pv": false,
+   "sample": "[新聞] 央行12/17恐吹升息風！專家估連升2至3次",
+   "sources": {
+    "ptt": 1,
+    "yt": 1
+   },
+   "links": [
+    {
+     "title": "[新聞] 央行12/17恐吹升息風！專家估連升2至3次",
+     "url": "https://www.ptt.cc/bbs/home-sale/M.1796607643.A.E04.html"
+    }
+   ],
+   "trend": [
+    1,
+    15,
+    11,
+    4,
+    1,
+    3,
+    2,
+    7,
+    4,
+    3,
+    7,
+    7,
+    8,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "group": "環境氣候",
+   "score": 0.0,
+   "today": 1,
+   "last3": 6,
+   "growth": -42,
+   "baseline": 1.71,
+   "pv": true,
+   "sample": "[新聞] 好急！小草醫轟何欣純「台中空污大爆發」",
+   "sources": {
+    "ptt": 1,
+    "yt": 0
+   },
+   "links": [
+    {
+     "title": "[新聞] 好急！小草醫轟何欣純「台中空污大爆發」",
+     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796612655.A.E04.html"
+    }
+   ],
+   "trend": [
+    1,
+    1,
+    0,
+    1,
+    2,
+    4,
+    0,
+    0,
+    1,
+    2,
+    4,
+    3,
+    2,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "group": "都更危老",
    "score": 0.0,
    "today": 0,
-   "last3": 10,
+   "last3": 7,
    "growth": -100,
-   "baseline": 6.14,
+   "baseline": 2.14,
    "pv": true,
    "sample": "",
    "sources": {
@@ -5377,7 +5366,134 @@ const RANK_DATA = {
    },
    "links": [],
    "trend": [
+    0,
     2,
+    2,
+    2,
+    4,
+    4,
+    2,
+    2,
+    0,
+    2,
+    2,
+    5,
+    2,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "group": "租屋居住",
+   "score": 0.0,
+   "today": 0,
+   "last3": 0,
+   "growth": -100,
+   "baseline": 1.14,
+   "pv": true,
+   "sample": "",
+   "sources": {
+    "ptt": 0,
+    "yt": 0
+   },
+   "links": [],
+   "trend": [
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "group": "醫療健保",
+   "score": 0.0,
+   "today": 0,
+   "last3": 4,
+   "growth": -100,
+   "baseline": 3.14,
+   "pv": true,
+   "sample": "",
+   "sources": {
+    "ptt": 0,
+    "yt": 2
+   },
+   "links": [],
+   "trend": [
+    1,
+    3,
+    13,
+    17,
+    2,
+    0,
+    2,
+    1,
+    4,
+    2,
+    9,
+    2,
+    2,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "group": "食安",
+   "score": 0.0,
+   "today": 0,
+   "last3": 1,
+   "growth": -100,
+   "baseline": 0.29,
+   "pv": true,
+   "sample": "",
+   "sources": {
+    "ptt": 0,
+    "yt": 3
+   },
+   "links": [],
+   "trend": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "group": "公共運輸",
+   "score": 0.0,
+   "today": 0,
+   "last3": 7,
+   "growth": -100,
+   "baseline": 6,
+   "pv": true,
+   "sample": "",
+   "sources": {
+    "ptt": 0,
+    "yt": 0
+   },
+   "links": [],
+   "trend": [
     11,
     10,
     13,
@@ -5390,6 +5506,7 @@ const RANK_DATA = {
     11,
     7,
     3,
+    4,
     0
    ],
    "lead": 0
